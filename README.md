@@ -45,7 +45,7 @@ Computer Systems Engineering student and freelance developer. I build **web, des
 ### Recent activity
 
 <!-- ACTIVITY:START -->
-1. <sub>Dec 1</sub> &nbsp; 🚀 Released [v0.21.0](https://github.com/Nightmare33n/DAW-releases/releases/tag/v0.21.0) of [DAW-releases](https://github.com/Nightmare33n/DAW-releases)
+1. <sub>Dec 6</sub> &nbsp; 🚀 Released [v0.21.1](https://github.com/Nightmare33n/DAW-releases/releases/tag/v0.21.1) of [DAW-releases](https://github.com/Nightmare33n/DAW-releases)
 2. <sub>Nov 20</sub> &nbsp; 🚀 Released [v1.0.0](https://github.com/Nightmare33n/Better-ScreenBox/releases/tag/v1.0.0) of [Better-ScreenBox](https://github.com/Nightmare33n/Better-ScreenBox)
 3. <sub>Nov 7</sub> &nbsp; 🚀 Released [v0.1.8](https://github.com/Nightmare33n/cross-share-releases/releases/tag/v0.1.8) of [cross-share-releases](https://github.com/Nightmare33n/cross-share-releases)
 <!-- ACTIVITY:END -->
