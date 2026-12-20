@@ -47,7 +47,6 @@ Computer Systems Engineering student and freelance developer. I build **web, des
 <!-- ACTIVITY:START -->
 1. <sub>Dec 20</sub> &nbsp; 🚀 Released [v1.1.7](https://github.com/Nightmare33n/Terraria-Custom-Launcher/releases/tag/v1.1.7) of [Terraria-Custom-Launcher](https://github.com/Nightmare33n/Terraria-Custom-Launcher)
 2. <sub>Dec 7</sub> &nbsp; 🚀 Released [v0.22.0](https://github.com/Nightmare33n/DAW-releases/releases/tag/v0.22.0) of [DAW-releases](https://github.com/Nightmare33n/DAW-releases)
-3. <sub>Nov 20</sub> &nbsp; 🚀 Released [v1.0.0](https://github.com/Nightmare33n/Better-ScreenBox/releases/tag/v1.0.0) of [Better-ScreenBox](https://github.com/Nightmare33n/Better-ScreenBox)
 <!-- ACTIVITY:END -->
 
 <sub>↑ updated automatically every 6 hours by a [GitHub Action](./.github/workflows/activity.yml)</sub>
